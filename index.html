@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Willary | Developer & AI Enthusiast</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: #050816;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  position: sticky;
+  top: 0;
+  background: rgba(5,8,22,.92);
+  backdrop-filter: blur(12px);
+  z-index: 10;
+  border-bottom: 1px solid #14264a;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #00d9ff;
+  text-shadow: 0 0 15px #008cff;
+}
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+nav a:hover { color: #00d9ff; }
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(ellipse at center, #10265a 0%, #050816 65%);
+}
+.tag {
+  color: #00d9ff;
+  border: 1px solid #008cff;
+  padding: 9px 18px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+.hero h1 {
+  font-size: clamp(48px, 9vw, 85px);
+  margin-bottom: 15px;
+  letter-spacing: -3px;
+}
+.hero h1 span {
+  color: #00d9ff;
+  text-shadow: 0 0 25px #0077ff;
+}
+.hero p {
+  color: #aab8d5;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 600px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 27px;
+  background: #00aaff;
+  color: #001020;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 25px #0077ff66;
+  transition: .3s;
+}
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 35px #00aaff;
+}
+section {
+  padding: 85px 9%;
+}
+.heading {
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+.heading span { color: #00d9ff; }
+.about p {
+  color: #aab8d5;
+  line-height: 1.9;
+  max-width: 750px;
+  font-size: 16px;
+}
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #0b142b;
+  border: 1px solid #19376a;
+  padding: 27px;
+  border-radius: 13px;
+  transition: .3s;
+}
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #00d9ff;
+  box-shadow: 0 0 25px #0077ff33;
+}
+.card h3 {
+  color: #00d9ff;
+  margin-bottom: 13px;
+}
+.card p {
+  color: #aab8d5;
+  line-height: 1.7;
+  font-size: 14px;
+}
+.contact {
+  text-align: center;
+  background: #080f23;
+}
+.contact p { color: #aab8d5; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #7385a9;
+  border-top: 1px solid #14264a;
+  font-size: 13px;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .8s;
+}
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media(max-width:600px) {
+  header { padding: 18px 5%; }
+  nav a { margin-left: 9px; font-size: 11px; }
+  .hero h1 { letter-spacing: -2px; }
+  section { padding: 65px 7%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">WILLARY.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+  <h1>I'm <span>Willary</span></h1>
+  <p>Developer & AI Enthusiast. Building innovative digital experiences and exploring the future of artificial intelligence.</p>
+  <a class="btn" href="#projects">Explore My Work →</a>
+</section>
+
+<section class="about reveal" id="about">
+  <h2 class="heading">About <span>Me</span></h2>
+  <p>
+    Hello! I'm Willary, a developer and AI enthusiast passionate
+    about technology, creativity and innovation.
+    I enjoy learning programming, building useful applications
+    and discovering how artificial intelligence can change the world.
+    My journey is just beginning, and I'm working towards creating
+    amazing things.
+  </p>
+</section>
+
+<section id="skills" class="reveal">
+  <h2 class="heading">My <span>Skills</span></h2>
+  <div class="skills">
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Creating structured and beautiful websites.</p>
+    </div>
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Designing modern layouts and animations.</p>
+    </div>
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Making websites interactive and dynamic.</p>
+    </div>
+    <div class="card">
+      <h3>Artificial Intelligence</h3>
+      <p>Exploring intelligent systems and AI assistants.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2 class="heading">My <span>Projects</span></h2>
+  <div class="projects">
+    <div class="card">
+      <h3>JARVIS AI</h3>
+      <p>An AI assistant project designed to explore intelligent interactions and automation.</p>
+    </div>
+    <div class="card">
+      <h3>My Portfolio</h3>
+      <p>This website is my personal digital space to showcase my journey and projects.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact reveal" id="contact">
+  <h2 class="heading">Let's <span>Connect</span></h2>
+  <p>Have an idea or a project? Let's create something amazing.</p>
+  <a class="btn" href="mailto:your@email.com">Contact Me</a>
+</section>
+</main>
+
+<footer>
+  © 2026 Willary. Built with passion and innovation.
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
